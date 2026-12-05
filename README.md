@@ -4,6 +4,8 @@
 
 # fnfl-v100-qwen4
 
+> **Active development has moved to [Chinook (`danexpo/chinook`)](https://github.com/danexpo/chinook)** — the unified standalone **NVIDIA V100 CUDA + AMD RDNA2 HIP** speculative LLM engine. This repository remains online as the original V100 Qwen4 release snapshot (including the latest RDNA2 HIP port and bug-sweep fixes).
+
 **Qwen4-35B-A3B (`UD-Q8_K_XL` + `MTP Q8_0` + CPU vision) running on 2× Tesla V100 32GB PCIe** via the custom Volta **FNFL** CUDA engine — with 4 pooled Q8 KV slots (1,048,576 total = 4× full 262K slots simultaneously), 6-gram lookup drafting, host-RAM prompt state caching (`--fnfl-pc`), draft telemetry, and adaptive draft depth.
 
 > **Status:** Tested end-to-end on 2× Tesla V100 32GB PCIe (CUDA 12.9, sm_70) against `Qwen/Qwen4-35B-A3B` `UD-Q8_K_XL` + `mtp-Qwen4-35B-A3B-Q8_0.gguf` + `mmproj-BF16.gguf`.
